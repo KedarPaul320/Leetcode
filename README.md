@@ -50,6 +50,7 @@
 | [0344-reverse-string](https://github.com/KedarPaul320/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/KedarPaul320/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/KedarPaul320/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/KedarPaul320/Leetcode/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/KedarPaul320/Leetcode/tree/master/0412-fizz-buzz) |
 | [0443-string-compression](https://github.com/KedarPaul320/Leetcode/tree/master/0443-string-compression) |
 | [0516-longest-palindromic-subsequence](https://github.com/KedarPaul320/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
@@ -216,6 +217,7 @@
 | [0152-maximum-product-subarray](https://github.com/KedarPaul320/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/KedarPaul320/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/KedarPaul320/Leetcode/tree/master/0213-house-robber-ii) |
+| [0392-is-subsequence](https://github.com/KedarPaul320/Leetcode/tree/master/0392-is-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/KedarPaul320/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/KedarPaul320/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/KedarPaul320/Leetcode/tree/master/0509-fibonacci-number) |
@@ -291,6 +293,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/KedarPaul320/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/KedarPaul320/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/KedarPaul320/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/KedarPaul320/Leetcode/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/KedarPaul320/Leetcode/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/KedarPaul320/Leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/KedarPaul320/Leetcode/tree/master/0567-permutation-in-string) |
